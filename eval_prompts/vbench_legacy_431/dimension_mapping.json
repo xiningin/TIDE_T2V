@@ -1,0 +1,21 @@
+{
+  "subject_consistency": [
+    "subject_consistency",
+    "motion_smoothness",
+    "dynamic_degree"
+  ],
+  "overall_consistency": [
+    "overall_consistency",
+    "aesthetic_quality",
+    "imaging_quality"
+  ],
+  "multiple_objects": [
+    "multiple_objects"
+  ],
+  "human_action": [
+    "human_action"
+  ],
+  "spatial_relationship": [
+    "spatial_relationship"
+  ]
+}

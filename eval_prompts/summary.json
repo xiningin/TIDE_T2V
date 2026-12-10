@@ -1,0 +1,55 @@
+{
+  "vbench_legacy": {
+    "total_prompts": 431,
+    "suites": {
+      "subject_consistency": 72,
+      "overall_consistency": 93,
+      "multiple_objects": 82,
+      "human_action": 100,
+      "spatial_relationship": 84
+    },
+    "variants": [
+      "raw",
+      "WanX/Wan2.1 seed 42",
+      "legacy VBench GPT-enhanced prompts for CogVideoX1.5"
+    ],
+    "reported_metric_mapping": {
+      "subject_consistency": [
+        "subject_consistency",
+        "motion_smoothness",
+        "dynamic_degree"
+      ],
+      "overall_consistency": [
+        "overall_consistency",
+        "aesthetic_quality",
+        "imaging_quality"
+      ],
+      "multiple_objects": [
+        "multiple_objects"
+      ],
+      "human_action": [
+        "human_action"
+      ],
+      "spatial_relationship": [
+        "spatial_relationship"
+      ]
+    },
+    "scope_note": "Complete for the five prompt suites and nine reported metrics used in this evaluation; not the full official VBench prompt suite."
+  },
+  "t2v_compbench": {
+    "total_prompts": 400,
+    "suites": {
+      "object_interactions": 200,
+      "generative_numeracy": 200
+    },
+    "variants": [
+      "raw",
+      "Wan2.2 DeepSeek prompt extension",
+      "CogVideoX-oriented DeepSeek rewrite"
+    ]
+  },
+  "table1_matched_subset": {
+    "total_prompts": 80,
+    "source": "experiments/table_1/matched_sana_eval/prompt_bundle.jsonl"
+  }
+}
